@@ -1,0 +1,16 @@
+name: 功能建议
+description: 描述一个希望改善的使用场景
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你在什么场景下遇到了困难？
+      description: 公开反馈请用示例数据替代私人信息。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你希望软件怎么做？
+    validations:
+      required: true

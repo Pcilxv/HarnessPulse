@@ -1,0 +1,26 @@
+name: 问题反馈
+description: 记录一个可以复现的异常
+body:
+  - type: markdown
+    attributes:
+      value: "这里的反馈公开可见。请遮盖账户信息、目录、会话标题与凭据，避免附上原始日志或数据库。"
+  - type: input
+    id: version
+    attributes:
+      label: HarnessPulse 版本与 Windows 版本
+      placeholder: 0.6.0 / Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请说明使用 Codex 还是 Antigravity，以及点击了哪些控件。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期结果和实际表现
+    validations:
+      required: true
