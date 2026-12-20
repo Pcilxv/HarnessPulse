@@ -19,7 +19,7 @@
 
 ### 一眼看清两个端
 
-**任务栏**　绿环代表 Codex，蓝紫环代表 Antigravity，双色环代表两端同时活跃。也可以打开桌面悬浮胶囊，长按拖动，松手贴边。
+**任务栏**　绿环代表 Codex，蓝紫环代表 Antigravity，双色环代表两端同时活跃。也可以打开桌面悬浮胶囊，按住任意位置就能拖动。松手时只有靠近屏幕边缘才会吸附，放在屏幕中间也能记住位置。
 
 <img src="assets/capsule-live.png" width="148" alt="生成时显示每秒输出 Token 数"> <img src="assets/capsule-idle.png" width="148" alt="空闲时显示剩余额度">
 

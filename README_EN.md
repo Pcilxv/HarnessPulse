@@ -6,7 +6,7 @@ A Windows 11 x64 desktop dashboard for Codex and Antigravity. Free to use, with 
 
 <p align="center"><img src="assets/demo.gif" width="360" alt="Live throughput, weekly allowance and activity heatmap using sample data"></p>
 
-- **Keep working.** Glance at the taskbar or a floating capsule for token throughput. Hold and drag the capsule to dock it at the edge of the screen. Open the panel to see which agents are generating or using tools.
+- **Keep working.** Glance at the taskbar or a floating capsule for token throughput. Drag the capsule anywhere. It snaps only when released near a screen edge and remembers its position after restart. Open the panel to see which agents are generating or using tools.
 - **Follow a Codex allowance cycle.** See how much of your allowance each day used between resets. Account usage may span devices, while token counts and API cost estimates cover local records only. Antigravity reports locally recorded activity.
 - **Investigate a spike.** Compare hourly or daily totals, throughput, cache hits, models and reasoning effort. Drill down by project and conversation. Linked child agents roll up into their parent conversation.
 
