@@ -12,6 +12,20 @@ A Windows 11 x64 desktop dashboard for Codex and Antigravity. Free to use, with 
 
 ![Usage history with example metrics](assets/history.png)
 
+## New in 0.7.0
+
+<img src="assets/modes.png" width="490" alt="Persistent mode and Fast mode active together">
+
+Five cyan-to-purple bars indicate persistent mode. A pulsing gold lightning bolt marks Fast mode. Both can appear together.
+
+<img src="assets/devices.png" width="442" alt="Two paired computers sharing Codex usage">
+
+**Optional Codex sync is off by default.** This Windows release requires a compatible self-hosted HTTPS service for sync. The server is not bundled. Signing in to ChatGPT does not pair a device.
+
+Under **偏好设置 → 多设备同步 → 连接设备**, enter the server address, a device name and a one-time code from the server. Once paired, use **生成配对码** to add a second computer within ten minutes. Select Codex and use the cloud menu to switch between all devices and one device.
+
+Sync merges identifiable, settled Codex requests, deduplicates repeats and retries offline uploads. Old daily aggregates without individual records cannot be merged. Live rates, project details, quota cycle breakdowns and Antigravity usage stay local. The server operator and paired devices can read the synced metrics. Only pair trusted devices.
+
 ## Getting started
 
 Download the `_x64-setup.exe` asset and accept the Windows administrator prompt to install the desktop app and its local process traffic service. Open HarnessPulse after using Codex or Antigravity on this PC. The first local import can take time. Antigravity hooks are optional.
@@ -20,6 +34,6 @@ The `~` marker indicates a live estimate. API-equivalent costs use model rates. 
 
 Install 0.6.0 manually if you have an older build. For subsequent versions go to **偏好设置 → 关于与更新 → 检查更新**. You can turn off automatic checks. Downloads require confirmation and the app verifies the signed package and its version before launching setup.
 
-Usage records stay on this PC. Price sync and update checks contact GitHub. Quota refresh uses the local Codex client. CSV exports can reveal local paths and conversation titles. Review them before sharing.
+Usage stays on this PC by default. Pairing sends Codex usage metrics to your own server. Price sync and update checks contact GitHub. Quota refresh uses the local Codex client. CSV exports can reveal local paths and conversation titles. Review them before sharing.
 
 [Privacy](PRIVACY.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Report an issue](https://github.com/Pcilxv/HarnessPulse/issues)
