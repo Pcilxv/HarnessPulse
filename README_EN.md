@@ -12,6 +12,8 @@ A Windows 11 x64 desktop dashboard for Codex and Antigravity. Free to use, with 
 
 ![Usage history with example metrics](assets/history.png)
 
+**0.7.1** updates usage totals incrementally and avoids rebuilding hidden history reports. New requests are still recorded while the history window is closed.
+
 ## New in 0.7.0
 
 <img src="assets/modes.png" width="490" alt="Persistent mode and Fast mode active together">
